@@ -238,9 +238,11 @@ function drawMosque(
     const w = Math.max(2, 10 - Math.floor(i * 0.6));
     px(ctx, mx - w / 2, GROUND_Y - 146 - i, w, 1, '#58697a');
   }
-  // Golden alem
-  px(ctx, mx - 1, GROUND_Y - 168, 2, 7, '#f59e0b');
-  px(ctx, mx - 3, GROUND_Y - 170, 6, 2, '#fbbf24');
+  // Golden crescent alem (Hilal)
+  px(ctx, mx - 1, GROUND_Y - 164, 2, 3, '#f59e0b');
+  px(ctx, mx - 3, GROUND_Y - 170, 2, 6, '#fbbf24');
+  px(ctx, mx - 2, GROUND_Y - 171, 4, 2, '#fde047');
+  px(ctx, mx - 2, GROUND_Y - 166, 4, 2, '#fbbf24');
 
   // Second minaret (right side for Mahya cable!)
   const rx = cx + 72;
@@ -256,8 +258,10 @@ function drawMosque(
     const w = Math.max(2, 10 - Math.floor(i * 0.6));
     px(ctx, rx - w / 2, GROUND_Y - 146 - i, w, 1, '#58697a');
   }
-  px(ctx, rx - 1, GROUND_Y - 168, 2, 7, '#f59e0b');
-  px(ctx, rx - 3, GROUND_Y - 170, 6, 2, '#fbbf24');
+  px(ctx, rx - 1, GROUND_Y - 164, 2, 3, '#f59e0b');
+  px(ctx, rx - 3, GROUND_Y - 170, 2, 6, '#fbbf24');
+  px(ctx, rx - 2, GROUND_Y - 171, 4, 2, '#fde047');
+  px(ctx, rx - 2, GROUND_Y - 166, 4, 2, '#fbbf24');
 
   // Mahya glowing banner between minarets
   ctx.strokeStyle = 'rgba(20, 25, 35, 0.55)';
@@ -289,10 +293,13 @@ function drawMosque(
     const halfW = Math.round(42 * Math.sqrt(1 - frac * frac));
     px(ctx, cx - halfW, GROUND_Y - 70 - i, halfW * 2, 1, i % 5 === 0 ? '#687a8c' : '#556778');
   }
-  // Golden Dome Alem
-  px(ctx, cx - 1, GROUND_Y - 108, 2, 11, '#f59e0b');
-  px(ctx, cx - 4, GROUND_Y - 110, 8, 3, '#fbbf24');
-  px(ctx, cx - 2, GROUND_Y - 112, 4, 2, '#fef08a');
+  // Golden Dome Crescent Alem (Hilal)
+  px(ctx, cx - 1, GROUND_Y - 101, 2, 4, '#f59e0b');
+  px(ctx, cx - 4, GROUND_Y - 110, 3, 9, '#fbbf24');
+  px(ctx, cx - 2, GROUND_Y - 112, 5, 2, '#fde047');
+  px(ctx, cx - 2, GROUND_Y - 103, 5, 2, '#fbbf24');
+  px(ctx, cx + 2, GROUND_Y - 111, 2, 2, '#fde047');
+  px(ctx, cx + 2, GROUND_Y - 104, 2, 2, '#fbbf24');
 
   // Arched Mosque Windows
   const winOffsets = [-42, -26, 26, 42];

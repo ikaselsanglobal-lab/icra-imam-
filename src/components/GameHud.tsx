@@ -1,6 +1,7 @@
 import React from 'react';
 import { Pause, Volume2, VolumeX, ArrowLeft, ArrowRight, Megaphone } from 'lucide-react';
 import { HudSnapshot, SpeedKey } from '../game/types';
+import { OutfitPixelAvatar } from './OutfitPixelAvatar';
 
 interface GameHudProps {
   hud: HudSnapshot;
@@ -29,14 +30,14 @@ export const GameHud: React.FC<GameHudProps> = ({
       <div className="flex items-start justify-between gap-2 sm:gap-4">
         {/* Left Cluster: Outfit Portrait + Prayer Clock + 3 Speed Buttons */}
         <div className="pointer-events-auto flex items-center gap-2.5 bg-[#0e1525]/92 border-2 border-[#334155] px-2.5 py-2 pixel-panel">
-          {/* Live Active Outfit Portrait */}
+          {/* Live Active Outfit Pixel Portrait */}
           <div
-            className={`w-10 h-10 sm:w-11 sm:h-11 shrink-0 overflow-hidden border-2 ${
+            className={`w-10 h-10 sm:w-11 sm:h-11 shrink-0 overflow-hidden border-2 flex items-center justify-center ${
               hud.outfit === 'motorcycle'
-                ? 'border-[#d9f91b] bg-zinc-900'
+                ? 'border-[#d9f91b] bg-[#1c230c]'
                 : hud.outfit === 'cubbe'
                 ? 'border-emerald-400 bg-[#0b2e22]'
-                : 'border-sky-400 bg-slate-800'
+                : 'border-sky-400 bg-[#0b2038]'
             }`}
             title={
               hud.outfit === 'motorcycle'
@@ -46,31 +47,7 @@ export const GameHud: React.FC<GameHudProps> = ({
                 : 'Normal İmam Kıyafeti'
             }
           >
-            {hud.outfit === 'cubbe' ? (
-              <svg viewBox="0 0 28 28" className="w-full h-full pixelated" aria-label="Cami Cübbesi">
-                <rect x="8" y="2" width="12" height="5" fill="#ffffff" />
-                <rect x="8" y="6" width="12" height="2" fill="#f59e0b" />
-                <rect x="9" y="8" width="10" height="7" fill="#f1c29b" />
-                <rect x="10" y="12" width="8" height="4" fill="#1c1917" />
-                <rect x="11" y="10" width="2" height="2" fill="#111827" />
-                <rect x="15" y="10" width="2" height="2" fill="#111827" />
-                <rect x="5" y="16" width="18" height="11" fill="#f8f5ec" />
-                <rect x="11" y="16" width="6" height="11" fill="#059669" />
-                <rect x="10" y="16" width="1" height="11" fill="#f59e0b" />
-                <rect x="17" y="16" width="1" height="11" fill="#f59e0b" />
-              </svg>
-            ) : (
-              <img
-                src={
-                  hud.outfit === 'motorcycle'
-                    ? '/assets/aistudio/image_d861760e.png'
-                    : '/assets/aistudio/image_6e134d1f.png'
-                }
-                alt={hud.outfit === 'motorcycle' ? 'Motor Kıyafeti' : 'Normal İmam Kıyafeti'}
-                referrerPolicy="no-referrer"
-                className="w-full h-full object-cover object-top"
-              />
-            )}
+            <OutfitPixelAvatar outfit={hud.outfit} className="w-9 h-9 sm:w-10 sm:h-10" />
           </div>
 
           <div className="flex flex-col min-w-[140px] sm:min-w-[175px]">

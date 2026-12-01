@@ -3,6 +3,7 @@ import { Play, Volume2, VolumeX } from 'lucide-react';
 import { PrayerScheduleItem, SPEED_CONFIGS, SpeedKey } from '../game/types';
 import { TURKISH_CITIES } from '../game/prayerTimes';
 import { PWAInstallButton } from './PWAInstallButton';
+import { OutfitPixelAvatar } from './OutfitPixelAvatar';
 
 interface TitleScreenProps {
   selectedCityId: string;
@@ -53,26 +54,24 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
         {/* Bespoke Retro Pixel SVG Lockup for İCRA İMAMI */}
         <div className="flex flex-col items-center text-center">
           <svg
-            viewBox="0 0 420 88"
+            viewBox="0 0 420 96"
             className="w-full max-w-[390px] sm:max-w-[460px] h-auto drop-shadow-[0_6px_0_rgba(8,12,24,0.92)]"
             role="img"
             aria-label="İcra İmamı"
           >
-            {/* Pixel mosque dome & crescent emblem above wordmark */}
-            <rect x="196" y="4" width="28" height="3" fill="#f59e0b" />
-            <rect x="208" y="0" width="4" height="10" fill="#fbbf24" />
-            <rect x="190" y="10" width="40" height="6" fill="#15803d" />
-            <rect x="182" y="16" width="56" height="6" fill="#166534" />
-            {/* Side minaret spires */}
-            <rect x="158" y="8" width="6" height="14" fill="#e7dec8" />
-            <rect x="160" y="3" width="2" height="5" fill="#fbbf24" />
-            <rect x="256" y="8" width="6" height="14" fill="#e7dec8" />
-            <rect x="258" y="3" width="2" height="5" fill="#fbbf24" />
+            {/* Unmistakable Golden Crescent (Hilal) above the green pixel dome */}
+            <path
+              d="M214 2 C206 2 201 7 201 13 C201 19 206 23 214 23 C216 23 218 22.3 219.5 21 C216.5 21.3 214 20.5 212 18.8 C209.5 16.7 209.5 9.3 212 7.2 C214 5.5 216.5 4.7 219.5 5 C218 3.2 216 2 214 2 Z"
+              fill="#fbbf24"
+            />
+            {/* Clean emerald mosque dome base */}
+            <rect x="194" y="24" width="32" height="4" fill="#15803d" />
+            <rect x="184" y="28" width="52" height="5" fill="#166534" />
 
             {/* Shadow text */}
             <text
               x="213"
-              y="66"
+              y="74"
               textAnchor="middle"
               fill="#090d18"
               fontFamily="'Silkscreen', monospace"
@@ -85,7 +84,7 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
             {/* Main golden-cream pixel text */}
             <text
               x="210"
-              y="63"
+              y="71"
               textAnchor="middle"
               fill="#fef08a"
               stroke="#92400e"
@@ -99,26 +98,21 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
               İCRA İMAMI
             </text>
             {/* Accent underline */}
-            <rect x="78" y="75" width="264" height="4" fill="#10b981" />
-            <rect x="148" y="75" width="124" height="4" fill="#f59e0b" />
+            <rect x="78" y="83" width="264" height="4" fill="#10b981" />
+            <rect x="148" y="83" width="124" height="4" fill="#f59e0b" />
           </svg>
           <p className="mt-1 text-sm sm:text-base text-slate-200 max-w-xl text-balance">
             5 vakit ezanına yetiş, halı sahadan Sincan Parkı&apos;na gençleri ve mahalle büyüklerini camiye topla!
           </p>
         </div>
 
-        {/* Setup Panel: Outfits Showcase + City Prayer Times + 3 Speed Selector */}
+        {/* Setup Panel: Unified Pixel-Art Outfits Showcase + City Prayer Times + 3 Speed Selector */}
         <div className="w-full bg-[#0f172a]/92 border-2 border-[#334155] pixel-panel p-4 sm:p-5 flex flex-col gap-4">
-          {/* 3 Imam Outfits (Using User's Real Uploaded Photos + Mosque Cübbe) */}
+          {/* 3 Imam Outfits — All in matching crisp pixel-art avatar theme */}
           <div className="grid grid-cols-3 gap-3">
             <div className="flex items-center gap-2.5 bg-[#162036] border border-[#2b3954] p-2">
-              <div className="w-12 h-12 sm:w-14 sm:h-14 shrink-0 border-2 border-sky-400/70 bg-slate-800 overflow-hidden">
-                <img
-                  src="/assets/aistudio/image_6e134d1f.png"
-                  alt="İcra İmamı Normal Sokak Kıyafeti"
-                  referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover object-top"
-                />
+              <div className="w-12 h-12 sm:w-14 sm:h-14 shrink-0 border-2 border-sky-400 bg-[#0b2038] flex items-center justify-center">
+                <OutfitPixelAvatar outfit="normal" className="w-11 h-11" />
               </div>
               <div className="min-w-0">
                 <div className="font-pixel text-[11px] sm:text-xs text-sky-300 truncate">SOKAK MODU</div>
@@ -127,13 +121,8 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
             </div>
 
             <div className="flex items-center gap-2.5 bg-[#162036] border border-[#2b3954] p-2">
-              <div className="w-12 h-12 sm:w-14 sm:h-14 shrink-0 border-2 border-[#d9f91b] bg-slate-800 overflow-hidden">
-                <img
-                  src="/assets/aistudio/image_d861760e.png"
-                  alt="İcra İmamı 1 Dakikalık Motor Bonusu Kıyafeti"
-                  referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover object-top"
-                />
+              <div className="w-12 h-12 sm:w-14 sm:h-14 shrink-0 border-2 border-[#d9f91b] bg-[#1c230c] flex items-center justify-center">
+                <OutfitPixelAvatar outfit="motorcycle" className="w-11 h-11" />
               </div>
               <div className="min-w-0">
                 <div className="font-pixel text-[11px] sm:text-xs text-[#d9f91b] truncate">MOTOR 60sn</div>
@@ -143,19 +132,7 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
 
             <div className="flex items-center gap-2.5 bg-[#162036] border border-[#2b3954] p-2">
               <div className="w-12 h-12 sm:w-14 sm:h-14 shrink-0 border-2 border-emerald-400 bg-[#0b2e22] flex items-center justify-center">
-                {/* Crisp Pixel Cübbe & Sarık Icon */}
-                <svg viewBox="0 0 28 28" className="w-11 h-11 pixelated" aria-hidden="true">
-                  <rect x="8" y="2" width="12" height="5" fill="#ffffff" />
-                  <rect x="8" y="6" width="12" height="2" fill="#f59e0b" />
-                  <rect x="9" y="8" width="10" height="7" fill="#f1c29b" />
-                  <rect x="10" y="12" width="8" height="4" fill="#1c1917" />
-                  <rect x="11" y="10" width="2" height="2" fill="#111827" />
-                  <rect x="15" y="10" width="2" height="2" fill="#111827" />
-                  <rect x="5" y="16" width="18" height="11" fill="#f8f5ec" />
-                  <rect x="11" y="16" width="6" height="11" fill="#059669" />
-                  <rect x="10" y="16" width="1" height="11" fill="#f59e0b" />
-                  <rect x="17" y="16" width="1" height="11" fill="#f59e0b" />
-                </svg>
+                <OutfitPixelAvatar outfit="cubbe" className="w-11 h-11" />
               </div>
               <div className="min-w-0">
                 <div className="font-pixel text-[11px] sm:text-xs text-emerald-300 truncate">CAMİ CÜBBESİ</div>
