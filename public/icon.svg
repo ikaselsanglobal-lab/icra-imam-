@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- Deep twilight navy pixel background -->
+  <rect width="64" height="64" fill="#0e1420" />
+  <!-- Outer subtle gold pixel frame -->
+  <rect x="2" y="2" width="60" height="60" fill="#162036" />
+  <rect x="4" y="4" width="56" height="56" fill="#0f172a" />
+
+  <!-- Twinkling pixel stars -->
+  <rect x="10" y="10" width="2" height="2" fill="#fef08a" />
+  <rect x="52" y="12" width="2" height="2" fill="#fef08a" />
+  <rect x="48" y="20" width="1" height="1" fill="#fde68a" />
+
+  <!-- Left & Right Minarets -->
+  <rect x="12" y="22" width="5" height="28" fill="#ebe4d3" />
+  <rect x="11" y="28" width="7" height="3" fill="#d4c9b0" />
+  <rect x="13" y="17" width="3" height="5" fill="#58697a" />
+  <rect x="14" y="13" width="1" height="4" fill="#fbbf24" />
+
+  <rect x="47" y="22" width="5" height="28" fill="#ebe4d3" />
+  <rect x="46" y="28" width="7" height="3" fill="#d4c9b0" />
+  <rect x="48" y="17" width="3" height="5" fill="#58697a" />
+  <rect x="49" y="13" width="1" height="4" fill="#fbbf24" />
+
+  <!-- Central Mosque Dome & Golden Alem -->
+  <rect x="31" y="9" width="2" height="6" fill="#f59e0b" />
+  <rect x="29" y="10" width="6" height="2" fill="#fde047" />
+  <rect x="26" y="15" width="12" height="3" fill="#556778" />
+  <rect x="22" y="18" width="20" height="4" fill="#64748b" />
+  <rect x="19" y="22" width="26" height="6" fill="#556778" />
+
+  <!-- Mosque Wall -->
+  <rect x="18" y="28" width="28" height="22" fill="#f2ecde" />
+  <rect x="18" y="28" width="28" height="2" fill="#d6ccb4" />
+  <!-- Emerald Arched Door -->
+  <rect x="27" y="34" width="10" height="16" fill="#15803d" />
+  <rect x="29" y="36" width="6" height="14" fill="#10b981" />
+  <!-- Windows -->
+  <rect x="21" y="34" width="4" height="7" fill="#fde047" />
+  <rect x="39" y="34" width="4" height="7" fill="#fde047" />
+
+  <!-- Ground & Neon-Yellow / Emerald Accent Bar -->
+  <rect x="6" y="50" width="52" height="4" fill="#16a34a" />
+  <rect x="14" y="54" width="36" height="3" fill="#d9f91b" />
+</svg>

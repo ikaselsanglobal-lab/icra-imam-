@@ -1,0 +1,8 @@
+{
+  "name": "İcra İmamı",
+  "description": "Gerçek namaz vakitleriyle uyumlu, 5 vakit cemaat toplayan 2D retro piksel art mahalle oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
